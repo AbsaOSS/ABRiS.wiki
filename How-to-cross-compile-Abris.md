@@ -15,6 +15,6 @@ change pom.xml to desired version:
 
 ```mvn clean package```
 
-reset all changes 
+Once you are finished delete all changes:
 
 ```git reset --hard``` 
