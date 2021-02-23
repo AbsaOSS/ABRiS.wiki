@@ -1,5 +1,6 @@
 ### Manual Part
 - push all changes you want to release to release branch, for example `release/4` will be release branch for all 4.x.x versions.
+- Change the version in pom if needed. Current version without `-SNAPSHOT` will be used as next version (e.g. `1.0.3-SNAPSHOT` will be released as `1.0.3`). 
 - run **ABRiS - Release** job in TeamCity on `release/4` branch
 
 ### Automatic Part
